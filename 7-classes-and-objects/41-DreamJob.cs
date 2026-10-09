@@ -5,14 +5,19 @@ using System;
 
 class DreamJob
 {
-  public string title;
-  public string description;
+    public string title;
+    public int salary;
+}
 
-  static void Main()
-  {
-    Job myJob = new Job();
+class Program
+{
+    static void Main()
+    {
+        Job dreamJob = new Job();
+        dreamJob.title = "Pop Star";
+        dreamJob.salary = 100000;
 
-    myJob.title = "Pop Star";
-    myJob.description = "perform Oops I Did It Again for millions of adoring fans";
-  }
+        Console.WriteLine(dreamJob.title);
+        Console.WriteLine(dreamJob.salary);
+    }
 }
