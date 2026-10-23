@@ -12,19 +12,19 @@ class CommunityGardener
     Plant plant3 = new Plant();
     Plant plant4 = new Plant();
 
-    plant1.name = "Garlic";
+    plant1.name = "Garlic 🧄";
     plant1.height = 30;
     plant1.edible = true;
 
-    plant2.name = "Tomato";
+    plant2.name = "Tomato 🍅";
     plant2.height = 110;
     plant2.edible = true;
 
-    plant3.name = "Okra";
+    plant3.name = "Okra 🫛";
     plant3.height = 90;
     plant3.edible = true;
 
-    plant4.name = "Marigolds";
+    plant4.name = "Marigolds 🌼";
     plant4.height = 45;
     plant4.edible = true;
 
