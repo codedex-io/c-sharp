@@ -5,11 +5,14 @@ using System;
 
 class BookClub
 {
-  public string title;
-  public string author;
-
   static void Main()
   {
     
   }
+}
+
+class Book
+{
+  public string title;
+  public string author;
 }
